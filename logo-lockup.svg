@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="KollabHub — Marques &amp; Influenceurs">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="80" y1="40" x2="368" y2="328">
+      <stop offset="0" stop-color="#FF3D6E"/>
+      <stop offset="1" stop-color="#FF7A45"/>
+    </linearGradient>
+    <linearGradient id="gt" gradientUnits="userSpaceOnUse" x1="740" y1="120" x2="1000" y2="250">
+      <stop offset="0" stop-color="#FF7A45"/>
+      <stop offset="1" stop-color="#FF3D6E"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="40" y="36" width="288" height="288" rx="75"/></clipPath>
+  </defs>
+  <rect x="40" y="36" width="288" height="288" rx="75" fill="url(#g)"/>
+  <g clip-path="url(#tile)">
+    <g fill="#fff" transform="translate(40 36) scale(0.5625)">
+      <rect x="150" y="116" width="62" height="280" rx="31"/>
+      <path d="M196 258 L342 122 M196 258 L346 398" fill="none" stroke="#fff" stroke-width="56" stroke-linecap="round"/>
+    </g>
+    <g fill="url(#g)" transform="translate(40 36) scale(0.5625)">
+      <circle cx="342" cy="122" r="13"/>
+      <circle cx="346" cy="398" r="13"/>
+      <circle cx="181" cy="147" r="13"/>
+    </g>
+  </g>
+  <text x="376" y="216" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="148" font-weight="800" letter-spacing="-4" fill="#FFFFFF">Kollab<tspan fill="url(#gt)">Hub</tspan></text>
+  <text x="380" y="272" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="27" font-weight="600" letter-spacing="7" fill="#8A8F9C">MARQUES × INFLUENCEURS</text>
+</svg>
